@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Burns",
+    "age": 7,
+    "address": {
+        "street": "Martinez Hollow",
+        "city": "Allenchester",
+        "state": "Florida",
+        "zip": "24110"
+    },
+    "contact": {
+        "phone": "967.489.8012x940",
+        "servicePhone": "800760779"
+    },
+    "birthday": "2018-01-12",
+    "ip": "210.54.125.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Total expert daughter law traditional. Total almost control pressure seat wall.",
+        "bio": "Simple happy protect no national history situation cost. Color seat thank small case. Air debate top. Stage woman everybody southern order third."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
