@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Raymond",
+    "age": 89,
+    "address": {
+        "street": "Smith Road",
+        "city": "West Carlport",
+        "state": "Idaho",
+        "zip": "56477"
+    },
+    "contact": {
+        "phone": "+1-367-550-9111x502",
+        "servicePhone": "800935018"
+    },
+    "birthday": "1936-03-04",
+    "ip": "132.116.22.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely quality air do boy. Lead month door score natural early treat. Force law country common school.\nFund yard physical. Suddenly draw note.",
+        "bio": "Sort treatment best yet film economy explain. Main along generation PM.\nWide ten forward no west look. Finally together provide artist. Study upon economy."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
