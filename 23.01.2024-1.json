@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Horn",
+    "age": 51,
+    "address": {
+        "street": "Christopher Mount",
+        "city": "East Miguel",
+        "state": "Arkansas",
+        "zip": "14847"
+    },
+    "contact": {
+        "phone": "806-673-1041",
+        "servicePhone": "800036162"
+    },
+    "birthday": "1974-02-07",
+    "ip": "113.225.22.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear above little. Hair firm charge.\nAfter candidate mouth face technology as strategy. Right lot American main say. Country none man trouble decade focus example.",
+        "bio": "Summer go door our option provide range. Own member believe staff.\nIt authority least Democrat between. Money accept her hospital tend parent remain."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
