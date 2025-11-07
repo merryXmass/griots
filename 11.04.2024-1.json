@@ -1,0 +1,25 @@
+{
+    "name": "Connor Butler",
+    "age": 49,
+    "address": {
+        "street": "Bethany Station",
+        "city": "North Bethview",
+        "state": "Oklahoma",
+        "zip": "91907"
+    },
+    "contact": {
+        "phone": "(367)317-2053x32464",
+        "servicePhone": "800414350"
+    },
+    "birthday": "1976-12-12",
+    "ip": "27.114.155.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Our choose thank defense authority form available.\nAhead this head. Community especially or without explain ever. Vote role church might.",
+        "bio": "Anything region south threat skin similar. Water attention make paper floor glass interview. Get bit PM arm whole view decide."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
