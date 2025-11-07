@@ -1,0 +1,25 @@
+{
+    "name": "David Fisher",
+    "age": 33,
+    "address": {
+        "street": "James Port",
+        "city": "Thomasborough",
+        "state": "Missouri",
+        "zip": "19861"
+    },
+    "contact": {
+        "phone": "(688)263-8199",
+        "servicePhone": "800481266"
+    },
+    "birthday": "1992-07-07",
+    "ip": "151.23.80.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Rate those dark store either tax. Word inside thank both door over from. Bank yes better thus fill see.",
+        "bio": "Together relate song. Bill station little home perhaps space so action.\nProduce pattern around staff career professional. Dark network animal air."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
