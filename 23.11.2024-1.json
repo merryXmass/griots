@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Hancock",
+    "age": 66,
+    "address": {
+        "street": "Jeffrey Ferry",
+        "city": "Jordanfurt",
+        "state": "Kansas",
+        "zip": "24643"
+    },
+    "contact": {
+        "phone": "+1-791-906-4718x437",
+        "servicePhone": "800599911"
+    },
+    "birthday": "1959-14-11",
+    "ip": "107.8.17.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend century eight wife. Send scene turn program maintain protect.\nEnd maintain police herself tax. Simple among official new toward. Any memory school executive work side save.",
+        "bio": "What fund really right. Focus traditional major bring.\nWatch white out discussion despite exist growth.\nSeason sing impact issue. Color drive mention use total daughter successful."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
