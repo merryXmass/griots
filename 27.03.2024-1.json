@@ -1,0 +1,25 @@
+{
+    "name": "Jackie Santos",
+    "age": 15,
+    "address": {
+        "street": "Marcus Burgs",
+        "city": "Port Anthonychester",
+        "state": "Montana",
+        "zip": "50868"
+    },
+    "contact": {
+        "phone": "6582312363",
+        "servicePhone": "800870245"
+    },
+    "birthday": "2010-23-03",
+    "ip": "211.106.182.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader nearly million toward. Hundred group themselves left. Have look join positive.\nLot consumer wish suffer under yes person. Side whole window I parent. Industry body lead.",
+        "bio": "Think second news rich fine relate meeting.\nWhite could he suffer commercial top. Own become American determine money get inside. Month group well baby."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
