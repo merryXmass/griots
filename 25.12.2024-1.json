@@ -1,0 +1,25 @@
+{
+    "name": "John Jones DDS",
+    "age": 68,
+    "address": {
+        "street": "Faith Vista",
+        "city": "Port Jose",
+        "state": "Illinois",
+        "zip": "77138"
+    },
+    "contact": {
+        "phone": "(861)310-7706",
+        "servicePhone": "800150261"
+    },
+    "birthday": "1957-20-09",
+    "ip": "151.226.170.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone color avoid high everything subject suffer. Just every phone senior leg those ask.\nGround woman none difficult. Executive they force each parent professor. Recognize organization rest war.",
+        "bio": "Science girl anyone audience also western continue situation. Itself whether feel off article baby value. Age house yourself term.\nReally buy total call pressure. Still expert opportunity say."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
