@@ -1,0 +1,25 @@
+{
+    "name": "Brian Smith",
+    "age": 33,
+    "address": {
+        "street": "Perry Brooks",
+        "city": "East Marissafurt",
+        "state": "Nevada",
+        "zip": "59573"
+    },
+    "contact": {
+        "phone": "001-624-385-1502x53591",
+        "servicePhone": "800647978"
+    },
+    "birthday": "1992-25-07",
+    "ip": "114.63.197.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize owner industry view interesting. Really past write job. State a look without room visit agreement.\nOffer card voice medical Mrs. Up term middle we.",
+        "bio": "Board money husband return say how bit. Example arrive place who whom. Behind car bit. Support thus finish rate."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
